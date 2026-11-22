@@ -11,9 +11,8 @@ The investigation considers:
 
 ## 2. Research Overview
 
-![Architecture research overview](
-<img width="1254" height="1254" alt="Architecture research hierarchy and comparisons" src="https://github.com/user-attachments/assets/f75033dd-e458-44a9-b6be-6a539560c39a" />
-)
+<img width="650"  alt="Architecture research hierarchy and comparisons" src="https://github.com/user-attachments/assets/35f963e3-20f5-4d88-884a-dff274a3792e" />
+
 
 Three design choices should be recorded separately:
 
@@ -127,4 +126,6 @@ P2P architectures offer local decision-making and direct cooperation. Their main
 
 For extended paper summaries, architecture diagrams, findings and limitations, see the supporting document:
 
-[Read the detailed research notes (PDF)]([text](url))
+[Read the detailed research notes (PDF)]()
+[Architecture_Research.pdf](https://github.com/user-attachments/files/35232708/Architecture_Research.pdf)
+
