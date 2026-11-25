@@ -22,6 +22,6 @@ https://www.researchgate.net/publication/245528715_Trust_algorithms_in_P2P_file_
 (https://www.comp.nus.edu.sg/~cs6203/guidelines/topic7/peer-trust.pdf)
 
 ### 7. Managing Trust in a Peer-2-Peer Information System (rida)
-[Trust_P2P_paper_notes.docx](https://github.com/user-attachments/files/35416737/Trust_P2P_paper_notes.docx)
-
 (https://www.emse.fr/~boissier/enseignement/sma05/exposes/cikm2001-trust.pdf)
+
+Notes -[Trust_P2P_paper_notes.docx](https://github.com/user-attachments/files/35416737/Trust_P2P_paper_notes.docx)
